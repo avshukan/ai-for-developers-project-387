@@ -1,5 +1,13 @@
 # Changelog
 
+## [0.4.0](https://github.com/avshukan/ai-for-developers-project-387/compare/v0.3.1...v0.4.0) (2026-06-24)
+
+
+### Features
+
+* add initial project configuration files including .dockerignore, .gitignore, .mcp.json, .nvmrc, and .release-please-manifest.json ([370c782](https://github.com/avshukan/ai-for-developers-project-387/commit/370c7825ce6cfda704a3fe9ed3ddf1258bab0125))
+* add initial project setup with TypeSpec API contract and release configuration ([e806df5](https://github.com/avshukan/ai-for-developers-project-387/commit/e806df5ffa7569c2ff3e9dded901ee83666d7282))
+
 ## [0.3.1](https://github.com/avshukan/ai-for-developers-project-386/compare/v0.3.0...v0.3.1) (2026-06-24)
 
 
